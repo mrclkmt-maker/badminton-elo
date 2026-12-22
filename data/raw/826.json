@@ -6,7 +6,7 @@
   "month": 12,
   "order": 198
  },
- "scraped": "2026-12-21",
+ "scraped": "2026-12-22",
  "groups": [
   {
    "result_id": 0,
@@ -24,51 +24,43 @@
      "sets": "12:5"
     },
     {
-     "id": "pavel-dvorak-b",
-     "name": "Pavel Dvořák",
-     "place": 2,
-     "points_matches": "4",
-     "points_place": "25",
-     "points_total": "449",
-     "sets": "7:7"
-    },
-    {
      "id": "ales-kubik-i",
      "name": "Aleš Kubík",
-     "place": 3,
-     "points_matches": "2",
-     "points_place": "12",
-     "points_total": "434",
-     "sets": "4:4"
+     "place": 2,
+     "points_matches": "6",
+     "points_place": "25",
+     "points_total": "451",
+     "sets": "10:5"
     },
     {
-     "id": "12408",
-     "name": "M***** V******",
-     "place": 4,
-     "points_matches": "0",
-     "points_place": "4",
-     "points_total": "424",
-     "sets": "4:6"
+     "id": "pavel-dvorak-b",
+     "name": "Pavel Dvořák",
+     "place": 3,
+     "points_matches": "4",
+     "points_place": "12",
+     "points_total": "436",
+     "sets": "8:10"
     },
     {
      "id": "tomas-hribek",
      "name": "Tomáš Hříbek",
+     "place": 4,
+     "points_matches": "2",
+     "points_place": "4",
+     "points_total": "426",
+     "sets": "7:9"
+    },
+    {
+     "id": "12408",
+     "name": "M***** V******",
      "place": 5,
      "points_matches": "0",
      "points_place": "0",
      "points_total": "420",
-     "sets": "4:9"
+     "sets": "4:12"
     }
    ],
    "matches": [
-    {
-     "a": "stanislav-sipka",
-     "b": "pavel-dvorak-b",
-     "sets_a": 3,
-     "sets_b": 1,
-     "winner": "stanislav-sipka",
-     "walkover": false
-    },
     {
      "a": "stanislav-sipka",
      "b": "ales-kubik-i",
@@ -79,9 +71,9 @@
     },
     {
      "a": "stanislav-sipka",
-     "b": "12408",
+     "b": "pavel-dvorak-b",
      "sets_a": 3,
-     "sets_b": 2,
+     "sets_b": 1,
      "winner": "stanislav-sipka",
      "walkover": false
     },
@@ -94,19 +86,19 @@
      "walkover": false
     },
     {
-     "a": "pavel-dvorak-b",
+     "a": "stanislav-sipka",
      "b": "12408",
      "sets_a": 3,
      "sets_b": 2,
-     "winner": "pavel-dvorak-b",
+     "winner": "stanislav-sipka",
      "walkover": false
     },
     {
-     "a": "pavel-dvorak-b",
-     "b": "tomas-hribek",
+     "a": "ales-kubik-i",
+     "b": "pavel-dvorak-b",
      "sets_a": 3,
-     "sets_b": 2,
-     "winner": "pavel-dvorak-b",
+     "sets_b": 1,
+     "winner": "ales-kubik-i",
      "walkover": false
     },
     {
@@ -116,6 +108,38 @@
      "sets_b": 1,
      "winner": "ales-kubik-i",
      "walkover": false
+    },
+    {
+     "a": "ales-kubik-i",
+     "b": "12408",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "ales-kubik-i",
+     "walkover": true
+    },
+    {
+     "a": "pavel-dvorak-b",
+     "b": "tomas-hribek",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "pavel-dvorak-b",
+     "walkover": false
+    },
+    {
+     "a": "pavel-dvorak-b",
+     "b": "12408",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "pavel-dvorak-b",
+     "walkover": false
+    },
+    {
+     "a": "tomas-hribek",
+     "b": "12408",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "tomas-hribek",
+     "walkover": true
     }
    ]
   },
@@ -554,8 +578,8 @@
    "title": "5. úroveň A - 340 bodů",
    "players": [
     {
-     "id": "vladimir-zak-1",
-     "name": "Vladimír Žák",
+     "id": "martin-kubu-l",
+     "name": "Martin Kubů",
      "place": 1,
      "points_matches": "4",
      "points_place": "30",
@@ -563,22 +587,22 @@
      "sets": "6:2"
     },
     {
-     "id": "lukas-strejc",
-     "name": "Lukáš Strejc",
+     "id": "vladimir-zak-1",
+     "name": "Vladimír Žák",
      "place": 2,
      "points_matches": "4",
      "points_place": "25",
      "points_total": "369",
-     "sets": "8:4"
+     "sets": "6:2"
     },
     {
-     "id": "martin-kubu-l",
-     "name": "Martin Kubů",
+     "id": "lukas-strejc",
+     "name": "Lukáš Strejc",
      "place": 3,
-     "points_matches": "2",
+     "points_matches": "4",
      "points_place": "12",
-     "points_total": "354",
-     "sets": "3:0"
+     "points_total": "356",
+     "sets": "10:7"
     },
     {
      "id": "jiri-svejda",
@@ -600,6 +624,22 @@
     }
    ],
    "matches": [
+    {
+     "a": "martin-kubu-l",
+     "b": "lukas-strejc",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "martin-kubu-l",
+     "walkover": false
+    },
+    {
+     "a": "martin-kubu-l",
+     "b": "jiri-svejda",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "martin-kubu-l",
+     "walkover": true
+    },
     {
      "a": "vladimir-zak-1",
      "b": "lukas-strejc",
@@ -633,14 +673,6 @@
      "walkover": false
     },
     {
-     "a": "martin-kubu-l",
-     "b": "jiri-svejda",
-     "sets_a": null,
-     "sets_b": null,
-     "winner": "martin-kubu-l",
-     "walkover": true
-    },
-    {
      "a": "jiri-svejda",
      "b": "ales-severa",
      "sets_a": 3,
@@ -663,7 +695,7 @@
      "points_matches": "4",
      "points_place": "30",
      "points_total": "374",
-     "sets": "8:5"
+     "sets": "8:6"
     },
     {
      "id": "jan-lubenik",
@@ -681,7 +713,7 @@
      "points_matches": "4",
      "points_place": "12",
      "points_total": "356",
-     "sets": "6:9"
+     "sets": "7:9"
     },
     {
      "id": "miroslav-blazek",
@@ -709,6 +741,14 @@
      "sets_a": 2,
      "sets_b": 3,
      "winner": "jan-lubenik",
+     "walkover": false
+    },
+    {
+     "a": "josef-kocian",
+     "b": "58826",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "josef-kocian",
      "walkover": false
     },
     {
@@ -980,7 +1020,7 @@
      "points_matches": "4",
      "points_place": "30",
      "points_total": "334",
-     "sets": "6:1"
+     "sets": "6:3"
     },
     {
      "id": "jan-kruta-s",
@@ -1007,7 +1047,7 @@
      "points_matches": "2",
      "points_place": "4",
      "points_total": "306",
-     "sets": "4:10"
+     "sets": "6:10"
     },
     {
      "id": "robert-rosenberg",
@@ -1020,6 +1060,14 @@
     }
    ],
    "matches": [
+    {
+     "a": "vit-budar",
+     "b": "kapil-vasudev",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "vit-budar",
+     "walkover": false
+    },
     {
      "a": "vit-budar",
      "b": "robert-rosenberg",
@@ -1062,22 +1110,22 @@
      "sets": "12:3"
     },
     {
-     "id": "katerina-kasparova",
-     "name": "Kateřina Kašparová",
-     "place": 2,
-     "points_matches": "4",
-     "points_place": "25",
-     "points_total": "329",
-     "sets": "7:4"
-    },
-    {
      "id": "46616",
      "name": "S******** L****",
+     "place": 2,
+     "points_matches": "6",
+     "points_place": "25",
+     "points_total": "331",
+     "sets": "11:3"
+    },
+    {
+     "id": "katerina-kasparova",
+     "name": "Kateřina Kašparová",
      "place": 3,
-     "points_matches": "2",
+     "points_matches": "4",
      "points_place": "12",
-     "points_total": "314",
-     "sets": "5:3"
+     "points_total": "316",
+     "sets": "7:7"
     },
     {
      "id": "jiri-trpkos",
@@ -1086,7 +1134,7 @@
      "points_matches": "2",
      "points_place": "4",
      "points_total": "306",
-     "sets": "4:6"
+     "sets": "4:9"
     },
     {
      "id": "marcel-kmet-z",
@@ -1101,17 +1149,17 @@
    "matches": [
     {
      "a": "michal-peca",
-     "b": "katerina-kasparova",
+     "b": "46616",
      "sets_a": 3,
-     "sets_b": 1,
+     "sets_b": 2,
      "winner": "michal-peca",
      "walkover": false
     },
     {
      "a": "michal-peca",
-     "b": "46616",
+     "b": "katerina-kasparova",
      "sets_a": 3,
-     "sets_b": 2,
+     "sets_b": 1,
      "winner": "michal-peca",
      "walkover": false
     },
@@ -1129,6 +1177,30 @@
      "sets_a": 3,
      "sets_b": 0,
      "winner": "michal-peca",
+     "walkover": false
+    },
+    {
+     "a": "46616",
+     "b": "katerina-kasparova",
+     "sets_a": 3,
+     "sets_b": 0,
+     "winner": "46616",
+     "walkover": false
+    },
+    {
+     "a": "46616",
+     "b": "jiri-trpkos",
+     "sets_a": 3,
+     "sets_b": 0,
+     "winner": "46616",
+     "walkover": false
+    },
+    {
+     "a": "46616",
+     "b": "marcel-kmet-z",
+     "sets_a": 3,
+     "sets_b": 0,
+     "winner": "46616",
      "walkover": false
     },
     {
@@ -1146,14 +1218,6 @@
      "sets_b": null,
      "winner": "katerina-kasparova",
      "walkover": true
-    },
-    {
-     "a": "46616",
-     "b": "marcel-kmet-z",
-     "sets_a": 3,
-     "sets_b": 0,
-     "winner": "46616",
-     "walkover": false
     },
     {
      "a": "jiri-trpkos",
@@ -1529,25 +1593,25 @@
      "points_matches": "2",
      "points_place": "12",
      "points_total": "294",
-     "sets": "4:6"
-    },
-    {
-     "id": "ales-rendl",
-     "name": "Aleš Rendl",
-     "place": 4,
-     "points_matches": "2",
-     "points_place": "4",
-     "points_total": "286",
-     "sets": "4:10"
+     "sets": "5:9"
     },
     {
      "id": "jaroslav-fibichr-z",
      "name": "Jaroslav Fibichr",
+     "place": 4,
+     "points_matches": "2",
+     "points_place": "4",
+     "points_total": "286",
+     "sets": "4:7"
+    },
+    {
+     "id": "ales-rendl",
+     "name": "Aleš Rendl",
      "place": 5,
-     "points_matches": "0",
+     "points_matches": "2",
      "points_place": "0",
-     "points_total": "280",
-     "sets": "1:6"
+     "points_total": "282",
+     "sets": "4:10"
     }
    ],
    "matches": [
@@ -1569,7 +1633,7 @@
     },
     {
      "a": "michael-draisaitl",
-     "b": "ales-rendl",
+     "b": "jaroslav-fibichr-z",
      "sets_a": 3,
      "sets_b": 0,
      "winner": "michael-draisaitl",
@@ -1577,7 +1641,7 @@
     },
     {
      "a": "michael-draisaitl",
-     "b": "jaroslav-fibichr-z",
+     "b": "ales-rendl",
      "sets_a": 3,
      "sets_b": 0,
      "winner": "michael-draisaitl",
@@ -1601,6 +1665,14 @@
     },
     {
      "a": "marek-necas-1",
+     "b": "jaroslav-fibichr-z",
+     "sets_a": 1,
+     "sets_b": 3,
+     "winner": "jaroslav-fibichr-z",
+     "walkover": false
+    },
+    {
+     "a": "marek-necas-1",
      "b": "ales-rendl",
      "sets_a": 3,
      "sets_b": 0,
@@ -1608,10 +1680,10 @@
      "walkover": false
     },
     {
-     "a": "ales-rendl",
-     "b": "jaroslav-fibichr-z",
-     "sets_a": 3,
-     "sets_b": 1,
+     "a": "jaroslav-fibichr-z",
+     "b": "ales-rendl",
+     "sets_a": 1,
+     "sets_b": 3,
      "winner": "ales-rendl",
      "walkover": false
     }
@@ -1729,31 +1801,31 @@
      "sets": "7:7"
     },
     {
-     "id": "martin-danis",
-     "name": "Martin Daniš",
+     "id": "tomas-hulle",
+     "name": "Tomas Hulle",
      "place": 3,
      "points_matches": "2",
      "points_place": "12",
      "points_total": "274",
-     "sets": "3:8"
+     "sets": "4:3"
     },
     {
-     "id": "mario-kobida",
-     "name": "Mário Kobida",
+     "id": "martin-danis",
+     "name": "Martin Daniš",
      "place": 4,
      "points_matches": "2",
      "points_place": "4",
      "points_total": "266",
-     "sets": "7:6"
+     "sets": "3:11"
     },
     {
-     "id": "tomas-hulle",
-     "name": "Tomas Hulle",
+     "id": "mario-kobida",
+     "name": "Mário Kobida",
      "place": 5,
-     "points_matches": "0",
+     "points_matches": "2",
      "points_place": "0",
-     "points_total": "260",
-     "sets": "1:3"
+     "points_total": "262",
+     "sets": "7:6"
     }
    ],
    "matches": [
@@ -1783,6 +1855,14 @@
     },
     {
      "a": "libor-kubanek",
+     "b": "tomas-hulle",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "libor-kubanek",
+     "walkover": false
+    },
+    {
+     "a": "libor-kubanek",
      "b": "martin-danis",
      "sets_a": 3,
      "sets_b": 0,
@@ -1798,11 +1878,11 @@
      "walkover": false
     },
     {
-     "a": "libor-kubanek",
-     "b": "tomas-hulle",
+     "a": "tomas-hulle",
+     "b": "martin-danis",
      "sets_a": 3,
-     "sets_b": 1,
-     "winner": "libor-kubanek",
+     "sets_b": 0,
+     "winner": "tomas-hulle",
      "walkover": false
     },
     {
@@ -1822,13 +1902,13 @@
    "title": "9. úroveň C - 260 bodů",
    "players": [
     {
-     "id": "lukas-vasek",
-     "name": "Lukáš Vasek",
+     "id": "ales-masek",
+     "name": "Aleš Mašek",
      "place": 1,
      "points_matches": "4",
      "points_place": "30",
      "points_total": "294",
-     "sets": "9:8"
+     "sets": "6:3"
     },
     {
      "id": "12421",
@@ -1840,22 +1920,22 @@
      "sets": "7:5"
     },
     {
-     "id": "ali-ahmad",
-     "name": "Ali Ahmad",
+     "id": "lukas-vasek",
+     "name": "Lukáš Vasek",
      "place": 3,
      "points_matches": "4",
      "points_place": "12",
      "points_total": "276",
-     "sets": "7:5"
+     "sets": "9:8"
     },
     {
-     "id": "ales-masek",
-     "name": "Aleš Mašek",
+     "id": "ali-ahmad",
+     "name": "Ali Ahmad",
      "place": 4,
-     "points_matches": "2",
+     "points_matches": "4",
      "points_place": "4",
-     "points_total": "266",
-     "sets": "3:1"
+     "points_total": "268",
+     "sets": "9:8"
     },
     {
      "id": "zdenek-opravil",
@@ -1869,11 +1949,43 @@
    ],
    "matches": [
     {
-     "a": "lukas-vasek",
-     "b": "12421",
+     "a": "ales-masek",
+     "b": "lukas-vasek",
      "sets_a": 3,
      "sets_b": 1,
+     "winner": "ales-masek",
+     "walkover": false
+    },
+    {
+     "a": "ales-masek",
+     "b": "ali-ahmad",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "ales-masek",
+     "walkover": false
+    },
+    {
+     "a": "12421",
+     "b": "lukas-vasek",
+     "sets_a": 1,
+     "sets_b": 3,
      "winner": "lukas-vasek",
+     "walkover": false
+    },
+    {
+     "a": "12421",
+     "b": "ali-ahmad",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "12421",
+     "walkover": false
+    },
+    {
+     "a": "12421",
+     "b": "zdenek-opravil",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "12421",
      "walkover": false
     },
     {
@@ -1886,34 +1998,10 @@
     },
     {
      "a": "lukas-vasek",
-     "b": "ales-masek",
-     "sets_a": 1,
-     "sets_b": 3,
-     "winner": "ales-masek",
-     "walkover": false
-    },
-    {
-     "a": "lukas-vasek",
      "b": "zdenek-opravil",
      "sets_a": 3,
      "sets_b": 1,
      "winner": "lukas-vasek",
-     "walkover": false
-    },
-    {
-     "a": "12421",
-     "b": "ali-ahmad",
-     "sets_a": 3,
-     "sets_b": 1,
-     "winner": "12421",
-     "walkover": false
-    },
-    {
-     "a": "12421",
-     "b": "zdenek-opravil",
-     "sets_a": 3,
-     "sets_b": 1,
-     "winner": "12421",
      "walkover": false
     },
     {
@@ -2008,10 +2096,10 @@
      "id": "chris-abu-dayeh-w",
      "name": "Chris Abu Dayeh",
      "place": 2,
-     "points_matches": "4",
+     "points_matches": "6",
      "points_place": "25",
-     "points_total": "269",
-     "sets": "8:6"
+     "points_total": "271",
+     "sets": "11:8"
     },
     {
      "id": "jan-ron",
@@ -2020,7 +2108,7 @@
      "points_matches": "2",
      "points_place": "12",
      "points_total": "254",
-     "sets": "3:0"
+     "sets": "5:3"
     },
     {
      "id": "sanjay-aravindhan",
@@ -2068,6 +2156,14 @@
     },
     {
      "a": "chris-abu-dayeh-w",
+     "b": "jan-ron",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "chris-abu-dayeh-w",
+     "walkover": false
+    },
+    {
+     "a": "chris-abu-dayeh-w",
      "b": "sanjay-aravindhan",
      "sets_a": 3,
      "sets_b": 2,
@@ -2107,68 +2203,52 @@
    "title": "10. úroveň C - 240 bodů",
    "players": [
     {
-     "id": "filip-jodas",
-     "name": "Filip Jodas",
-     "place": 1,
-     "points_matches": "4",
-     "points_place": "30",
-     "points_total": "274",
-     "sets": "6:3"
-    },
-    {
      "id": "pavel-halatek",
      "name": "Pavel Halátek",
-     "place": 2,
-     "points_matches": "4",
-     "points_place": "25",
-     "points_total": "269",
-     "sets": "7:5"
+     "place": 1,
+     "points_matches": "6",
+     "points_place": "30",
+     "points_total": "276",
+     "sets": "10:5"
     },
     {
      "id": "17764",
      "name": "P*** N****",
-     "place": 3,
-     "points_matches": "2",
-     "points_place": "12",
-     "points_total": "254",
-     "sets": "4:5"
-    },
-    {
-     "id": "27091",
-     "name": "M**** Š*****",
-     "place": 4,
-     "points_matches": "0",
-     "points_place": "4",
-     "points_total": "244",
-     "sets": "2:3"
+     "place": 2,
+     "points_matches": "4",
+     "points_place": "25",
+     "points_total": "269",
+     "sets": "7:6"
     },
     {
      "id": "michal-necas",
      "name": "Michal Nečas",
+     "place": 3,
+     "points_matches": "4",
+     "points_place": "12",
+     "points_total": "256",
+     "sets": "9:8"
+    },
+    {
+     "id": "filip-jodas",
+     "name": "Filip Jodas",
+     "place": 4,
+     "points_matches": "4",
+     "points_place": "4",
+     "points_total": "248",
+     "sets": "8:6"
+    },
+    {
+     "id": "27091",
+     "name": "M**** Š*****",
      "place": 5,
      "points_matches": "0",
      "points_place": "0",
      "points_total": "240",
-     "sets": "3:6"
+     "sets": "3:12"
     }
    ],
    "matches": [
-    {
-     "a": "filip-jodas",
-     "b": "pavel-halatek",
-     "sets_a": 3,
-     "sets_b": 1,
-     "winner": "filip-jodas",
-     "walkover": false
-    },
-    {
-     "a": "filip-jodas",
-     "b": "27091",
-     "sets_a": 3,
-     "sets_b": 2,
-     "winner": "filip-jodas",
-     "walkover": false
-    },
     {
      "a": "pavel-halatek",
      "b": "17764",
@@ -2186,11 +2266,59 @@
      "walkover": false
     },
     {
+     "a": "pavel-halatek",
+     "b": "filip-jodas",
+     "sets_a": 1,
+     "sets_b": 3,
+     "winner": "filip-jodas",
+     "walkover": false
+    },
+    {
+     "a": "pavel-halatek",
+     "b": "27091",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "pavel-halatek",
+     "walkover": true
+    },
+    {
      "a": "17764",
      "b": "michal-necas",
      "sets_a": 3,
      "sets_b": 2,
      "winner": "17764",
+     "walkover": false
+    },
+    {
+     "a": "17764",
+     "b": "27091",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "17764",
+     "walkover": false
+    },
+    {
+     "a": "michal-necas",
+     "b": "filip-jodas",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "michal-necas",
+     "walkover": false
+    },
+    {
+     "a": "michal-necas",
+     "b": "27091",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "michal-necas",
+     "walkover": true
+    },
+    {
+     "a": "filip-jodas",
+     "b": "27091",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "filip-jodas",
      "walkover": false
     }
    ]
@@ -2279,6 +2407,14 @@
      "sets_b": 1,
      "winner": "matej-kotrba-c",
      "walkover": false
+    },
+    {
+     "a": "matej-kotrba-c",
+     "b": "katerina-matkova",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "matej-kotrba-c",
+     "walkover": true
     },
     {
      "a": "ales-ulmajer",
@@ -2988,22 +3124,22 @@
      "sets": "9:1"
     },
     {
-     "id": "peter-w-v",
-     "name": "Peter W.",
-     "place": 2,
-     "points_matches": "2",
-     "points_place": "25",
-     "points_total": "207",
-     "sets": "3:3"
-    },
-    {
      "id": "miroslav-kotaska",
      "name": "Miroslav Kotaška",
+     "place": 2,
+     "points_matches": "4",
+     "points_place": "25",
+     "points_total": "209",
+     "sets": "6:8"
+    },
+    {
+     "id": "peter-w-v",
+     "name": "Peter W.",
      "place": 3,
      "points_matches": "2",
      "points_place": "12",
      "points_total": "194",
-     "sets": "3:6"
+     "sets": "3:3"
     },
     {
      "id": "jan-puskar",
@@ -3012,7 +3148,7 @@
      "points_matches": "0",
      "points_place": "4",
      "points_total": "184",
-     "sets": "1:3"
+     "sets": "3:6"
     },
     {
      "id": "misha-biryukov",
@@ -3027,7 +3163,7 @@
    "matches": [
     {
      "a": "jaroslav-janda-u",
-     "b": "peter-w-v",
+     "b": "miroslav-kotaska",
      "sets_a": 3,
      "sets_b": 0,
      "winner": "jaroslav-janda-u",
@@ -3035,7 +3171,7 @@
     },
     {
      "a": "jaroslav-janda-u",
-     "b": "miroslav-kotaska",
+     "b": "peter-w-v",
      "sets_a": 3,
      "sets_b": 0,
      "winner": "jaroslav-janda-u",
@@ -3050,11 +3186,19 @@
      "walkover": false
     },
     {
-     "a": "peter-w-v",
-     "b": "miroslav-kotaska",
-     "sets_a": 3,
-     "sets_b": 0,
+     "a": "miroslav-kotaska",
+     "b": "peter-w-v",
+     "sets_a": 0,
+     "sets_b": 3,
      "winner": "peter-w-v",
+     "walkover": false
+    },
+    {
+     "a": "miroslav-kotaska",
+     "b": "jan-puskar",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "miroslav-kotaska",
      "walkover": false
     },
     {
@@ -3250,13 +3394,13 @@
      "sets": "3:4"
     },
     {
-     "id": "bohumir-petr",
-     "name": "Bohumír Petr",
+     "id": "59603",
+     "name": "A*** V******",
      "place": 3,
-     "points_matches": "0",
+     "points_matches": "2",
      "points_place": "12",
-     "points_total": "172",
-     "sets": "0:3"
+     "points_total": "174",
+     "sets": "4:7"
     },
     {
      "id": "jakub-machat-u",
@@ -3268,8 +3412,8 @@
      "sets": "0:3"
     },
     {
-     "id": "59603",
-     "name": "A*** V******",
+     "id": "bohumir-petr",
+     "name": "Bohumír Petr",
      "place": 5,
      "points_matches": "0",
      "points_place": "0",
@@ -3288,7 +3432,7 @@
     },
     {
      "a": "martin-nepras-a",
-     "b": "bohumir-petr",
+     "b": "59603",
      "sets_a": 3,
      "sets_b": 0,
      "winner": "martin-nepras-a",
@@ -3304,7 +3448,7 @@
     },
     {
      "a": "martin-nepras-a",
-     "b": "59603",
+     "b": "bohumir-petr",
      "sets_a": 3,
      "sets_b": 0,
      "winner": "martin-nepras-a",
@@ -3316,6 +3460,14 @@
      "sets_a": 3,
      "sets_b": 1,
      "winner": "radek-kokes",
+     "walkover": false
+    },
+    {
+     "a": "59603",
+     "b": "bohumir-petr",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "59603",
      "walkover": false
     }
    ]
@@ -3457,10 +3609,10 @@
      "id": "20129",
      "name": "O***** R*******",
      "place": 1,
-     "points_matches": "6",
+     "points_matches": "8",
      "points_place": "30",
-     "points_total": "176",
-     "sets": "9:4"
+     "points_total": "178",
+     "sets": "12:4"
     },
     {
      "id": "frantisek-beles",
@@ -3478,7 +3630,7 @@
      "points_matches": "2",
      "points_place": "12",
      "points_total": "154",
-     "sets": "3:2"
+     "sets": "3:5"
     },
     {
      "id": "dominika-menclova",
@@ -3505,6 +3657,14 @@
      "b": "frantisek-beles",
      "sets_a": 3,
      "sets_b": 2,
+     "winner": "20129",
+     "walkover": false
+    },
+    {
+     "a": "20129",
+     "b": "martin-kuben",
+     "sets_a": 3,
+     "sets_b": 0,
      "winner": "20129",
      "walkover": false
     },
@@ -3681,10 +3841,10 @@
      "id": "jiri-macourek-h",
      "name": "Jiří Macourek",
      "place": 3,
-     "points_matches": "2",
+     "points_matches": "4",
      "points_place": "12",
-     "points_total": "154",
-     "sets": "5:6"
+     "points_total": "156",
+     "sets": "8:7"
     },
     {
      "id": "48612",
@@ -3693,7 +3853,7 @@
      "points_matches": "2",
      "points_place": "4",
      "points_total": "146",
-     "sets": "3:8"
+     "sets": "4:11"
     },
     {
      "id": "david-randuska",
@@ -3752,6 +3912,14 @@
      "sets_a": 3,
      "sets_b": 0,
      "winner": "josef-oslejsek",
+     "walkover": false
+    },
+    {
+     "a": "jiri-macourek-h",
+     "b": "48612",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "jiri-macourek-h",
      "walkover": false
     },
     {
@@ -4211,10 +4379,10 @@
      "id": "jan-pivonka",
      "name": "Jan Pivoňka",
      "place": 2,
-     "points_matches": "4",
+     "points_matches": "6",
      "points_place": "25",
-     "points_total": "129",
-     "sets": "8:3"
+     "points_total": "131",
+     "sets": "11:3"
     },
     {
      "id": "volodymyr-lugovyy",
@@ -4232,7 +4400,7 @@
      "points_matches": "2",
      "points_place": "4",
      "points_total": "106",
-     "sets": "3:3"
+     "sets": "3:6"
     },
     {
      "id": "milan-peterka",
@@ -4268,6 +4436,14 @@
      "sets_b": 0,
      "winner": "jan-pivonka",
      "walkover": false
+    },
+    {
+     "a": "jan-pivonka",
+     "b": "miroslav-osmancik",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "jan-pivonka",
+     "walkover": true
     },
     {
      "a": "volodymyr-lugovyy",
@@ -4357,40 +4533,40 @@
    "title": "18. úroveň A - 80 bodů",
    "players": [
     {
+     "id": "daniel-frajt",
+     "name": "Daniel Frajt",
+     "place": 1,
+     "points_matches": "6",
+     "points_place": "30",
+     "points_total": "116",
+     "sets": "9:1"
+    },
+    {
      "id": "zdenek-valek-j",
      "name": "Zdeněk Válek",
-     "place": 1,
+     "place": 2,
      "points_matches": "4",
-     "points_place": "30",
-     "points_total": "114",
+     "points_place": "25",
+     "points_total": "109",
      "sets": "6:0"
     },
     {
      "id": "jan-gebrt",
      "name": "Jan Gebrt",
-     "place": 2,
+     "place": 3,
      "points_matches": "4",
-     "points_place": "25",
-     "points_total": "109",
-     "sets": "6:5"
+     "points_place": "12",
+     "points_total": "96",
+     "sets": "7:8"
     },
     {
      "id": "jindrich-slama",
      "name": "Jindřich Sláma",
-     "place": 3,
-     "points_matches": "2",
-     "points_place": "12",
-     "points_total": "94",
-     "sets": "5:3"
-    },
-    {
-     "id": "daniel-frajt",
-     "name": "Daniel Frajt",
      "place": 4,
-     "points_matches": "0",
+     "points_matches": "2",
      "points_place": "4",
-     "points_total": "84",
-     "sets": "0:3"
+     "points_total": "86",
+     "sets": "5:6"
     },
     {
      "id": "61537",
@@ -4403,6 +4579,30 @@
     }
    ],
    "matches": [
+    {
+     "a": "daniel-frajt",
+     "b": "jan-gebrt",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "daniel-frajt",
+     "walkover": false
+    },
+    {
+     "a": "daniel-frajt",
+     "b": "jindrich-slama",
+     "sets_a": 3,
+     "sets_b": 0,
+     "winner": "daniel-frajt",
+     "walkover": false
+    },
+    {
+     "a": "daniel-frajt",
+     "b": "61537",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "daniel-frajt",
+     "walkover": true
+    },
     {
      "a": "zdenek-valek-j",
      "b": "jan-gebrt",
@@ -4662,10 +4862,10 @@
      "id": "marek-medek",
      "name": "Marek Medek",
      "place": 2,
-     "points_matches": "4",
+     "points_matches": "6",
      "points_place": "25",
-     "points_total": "89",
-     "sets": "8:3"
+     "points_total": "91",
+     "sets": "11:4"
     },
     {
      "id": "ondrej-schejbal",
@@ -4674,7 +4874,7 @@
      "points_matches": "2",
      "points_place": "12",
      "points_total": "74",
-     "sets": "5:4"
+     "sets": "6:7"
     },
     {
      "id": "61736",
@@ -4718,6 +4918,14 @@
      "sets_a": 3,
      "sets_b": 0,
      "winner": "andrea-lukesova",
+     "walkover": false
+    },
+    {
+     "a": "marek-medek",
+     "b": "ondrej-schejbal",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "marek-medek",
      "walkover": false
     },
     {
