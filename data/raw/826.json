@@ -6,7 +6,7 @@
   "month": 12,
   "order": 198
  },
- "scraped": "2026-12-24",
+ "scraped": "2026-12-25",
  "groups": [
   {
    "result_id": 0,
@@ -737,40 +737,40 @@
    "title": "5. úroveň B - 340 bodů",
    "players": [
     {
-     "id": "josef-kocian",
-     "name": "Josef Kocián",
+     "id": "58826",
+     "name": "Y******* S*******",
      "place": 1,
      "points_matches": "4",
      "points_place": "30",
      "points_total": "374",
-     "sets": "8:6"
-    },
-    {
-     "id": "jan-lubenik",
-     "name": "Jan Lubeník",
-     "place": 2,
-     "points_matches": "4",
-     "points_place": "25",
-     "points_total": "369",
-     "sets": "8:6"
-    },
-    {
-     "id": "58826",
-     "name": "Y******* S*******",
-     "place": 3,
-     "points_matches": "4",
-     "points_place": "12",
-     "points_total": "356",
      "sets": "7:9"
     },
     {
      "id": "miroslav-blazek",
      "name": "Miroslav Blažek",
+     "place": 2,
+     "points_matches": "4",
+     "points_place": "25",
+     "points_total": "369",
+     "sets": "7:4"
+    },
+    {
+     "id": "jan-lubenik",
+     "name": "Jan Lubeník",
+     "place": 3,
+     "points_matches": "4",
+     "points_place": "12",
+     "points_total": "356",
+     "sets": "8:6"
+    },
+    {
+     "id": "josef-kocian",
+     "name": "Josef Kocián",
      "place": 4,
-     "points_matches": "2",
+     "points_matches": "4",
      "points_place": "4",
-     "points_total": "346",
-     "sets": "4:4"
+     "points_total": "348",
+     "sets": "8:9"
     },
     {
      "id": "dmitrij-lisnak",
@@ -784,46 +784,6 @@
    ],
    "matches": [
     {
-     "a": "josef-kocian",
-     "b": "jan-lubenik",
-     "sets_a": 2,
-     "sets_b": 3,
-     "winner": "jan-lubenik",
-     "walkover": false
-    },
-    {
-     "a": "josef-kocian",
-     "b": "58826",
-     "sets_a": 3,
-     "sets_b": 1,
-     "winner": "josef-kocian",
-     "walkover": false
-    },
-    {
-     "a": "josef-kocian",
-     "b": "dmitrij-lisnak",
-     "sets_a": 3,
-     "sets_b": 2,
-     "winner": "josef-kocian",
-     "walkover": false
-    },
-    {
-     "a": "jan-lubenik",
-     "b": "58826",
-     "sets_a": 2,
-     "sets_b": 3,
-     "winner": "58826",
-     "walkover": false
-    },
-    {
-     "a": "jan-lubenik",
-     "b": "dmitrij-lisnak",
-     "sets_a": 3,
-     "sets_b": 1,
-     "winner": "jan-lubenik",
-     "walkover": false
-    },
-    {
      "a": "58826",
      "b": "miroslav-blazek",
      "sets_a": 3,
@@ -832,11 +792,59 @@
      "walkover": false
     },
     {
+     "a": "58826",
+     "b": "jan-lubenik",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "58826",
+     "walkover": false
+    },
+    {
+     "a": "58826",
+     "b": "josef-kocian",
+     "sets_a": 1,
+     "sets_b": 3,
+     "winner": "josef-kocian",
+     "walkover": false
+    },
+    {
+     "a": "miroslav-blazek",
+     "b": "josef-kocian",
+     "sets_a": 3,
+     "sets_b": 0,
+     "winner": "miroslav-blazek",
+     "walkover": false
+    },
+    {
      "a": "miroslav-blazek",
      "b": "dmitrij-lisnak",
      "sets_a": 3,
      "sets_b": 1,
      "winner": "miroslav-blazek",
+     "walkover": false
+    },
+    {
+     "a": "jan-lubenik",
+     "b": "josef-kocian",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "jan-lubenik",
+     "walkover": false
+    },
+    {
+     "a": "jan-lubenik",
+     "b": "dmitrij-lisnak",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "jan-lubenik",
+     "walkover": false
+    },
+    {
+     "a": "josef-kocian",
+     "b": "dmitrij-lisnak",
+     "sets_a": 3,
+     "sets_b": 2,
+     "winner": "josef-kocian",
      "walkover": false
     }
    ]
