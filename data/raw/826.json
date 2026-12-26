@@ -6,7 +6,7 @@
   "month": 12,
   "order": 198
  },
- "scraped": "2026-12-25",
+ "scraped": "2026-12-26",
  "groups": [
   {
    "result_id": 0,
@@ -510,46 +510,46 @@
      "id": "jakub-zika-p",
      "name": "Jakub Zíka",
      "place": 1,
-     "points_matches": "4",
+     "points_matches": "6",
      "points_place": "30",
-     "points_total": "394",
-     "sets": "8:4"
+     "points_total": "396",
+     "sets": "11:4"
     },
     {
      "id": "ladislav-navratil",
      "name": "Ladislav Navrátil",
      "place": 2,
-     "points_matches": "4",
+     "points_matches": "6",
      "points_place": "25",
-     "points_total": "389",
-     "sets": "8:9"
+     "points_total": "391",
+     "sets": "11:6"
     },
     {
      "id": "filip-rysl",
      "name": "Filip Rysl",
      "place": 3,
-     "points_matches": "4",
+     "points_matches": "6",
      "points_place": "12",
-     "points_total": "376",
-     "sets": "7:6"
-    },
-    {
-     "id": "michal-janotka",
-     "name": "Michal Janotka",
-     "place": 4,
-     "points_matches": "2",
-     "points_place": "4",
-     "points_total": "366",
-     "sets": "3:0"
+     "points_total": "378",
+     "sets": "10:6"
     },
     {
      "id": "jan-rys",
      "name": "Jan Rys",
+     "place": 4,
+     "points_matches": "2",
+     "points_place": "4",
+     "points_total": "366",
+     "sets": "5:9"
+    },
+    {
+     "id": "michal-janotka",
+     "name": "Michal Janotka",
      "place": 5,
      "points_matches": "0",
      "points_place": "0",
      "points_total": "360",
-     "sets": "2:9"
+     "sets": "0:12"
     }
    ],
    "matches": [
@@ -578,6 +578,14 @@
      "walkover": false
     },
     {
+     "a": "jakub-zika-p",
+     "b": "michal-janotka",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "jakub-zika-p",
+     "walkover": true
+    },
+    {
      "a": "ladislav-navratil",
      "b": "filip-rysl",
      "sets_a": 2,
@@ -594,12 +602,36 @@
      "walkover": false
     },
     {
+     "a": "ladislav-navratil",
+     "b": "michal-janotka",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "ladislav-navratil",
+     "walkover": true
+    },
+    {
      "a": "filip-rysl",
      "b": "jan-rys",
      "sets_a": 3,
      "sets_b": 1,
      "winner": "filip-rysl",
      "walkover": false
+    },
+    {
+     "a": "filip-rysl",
+     "b": "michal-janotka",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "filip-rysl",
+     "walkover": true
+    },
+    {
+     "a": "jan-rys",
+     "b": "michal-janotka",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "jan-rys",
+     "walkover": true
     }
    ]
   },
@@ -995,10 +1027,10 @@
      "id": "jan-novak-n",
      "name": "Jan Novak",
      "place": 2,
-     "points_matches": "2",
+     "points_matches": "4",
      "points_place": "25",
-     "points_total": "347",
-     "sets": "3:1"
+     "points_total": "349",
+     "sets": "6:1"
     },
     {
      "id": "jan-kutman",
@@ -1007,7 +1039,7 @@
      "points_matches": "2",
      "points_place": "12",
      "points_total": "334",
-     "sets": "3:3"
+     "sets": "3:6"
     },
     {
      "id": "martin-hauptvogl",
@@ -1043,6 +1075,14 @@
      "sets_a": 3,
      "sets_b": 0,
      "winner": "adam-borovka",
+     "walkover": false
+    },
+    {
+     "a": "jan-novak-n",
+     "b": "jan-kutman",
+     "sets_a": 3,
+     "sets_b": 0,
+     "winner": "jan-novak-n",
      "walkover": false
     },
     {
