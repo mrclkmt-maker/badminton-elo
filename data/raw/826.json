@@ -6,7 +6,7 @@
   "month": 12,
   "order": 198
  },
- "scraped": "2026-12-28",
+ "scraped": "2026-12-29",
  "groups": [
   {
    "result_id": 0,
@@ -799,7 +799,7 @@
      "points_matches": "4",
      "points_place": "30",
      "points_total": "374",
-     "sets": "7:9"
+     "sets": "7:6"
     },
     {
      "id": "miroslav-blazek",
@@ -832,10 +832,10 @@
      "id": "dmitrij-lisnak",
      "name": "Dmitrij Lisňak",
      "place": 5,
-     "points_matches": "2",
+     "points_matches": "0",
      "points_place": "0",
-     "points_total": "342",
-     "sets": "7:9"
+     "points_total": "340",
+     "sets": "4:9"
     }
    ],
    "matches": [
@@ -1962,10 +1962,10 @@
      "id": "tomas-tacheci",
      "name": "Tomáš Tachecí",
      "place": 1,
-     "points_matches": "6",
+     "points_matches": "8",
      "points_place": "30",
-     "points_total": "296",
-     "sets": "9:3"
+     "points_total": "298",
+     "sets": "12:4"
     },
     {
      "id": "libor-kubanek",
@@ -1983,7 +1983,7 @@
      "points_matches": "2",
      "points_place": "12",
      "points_total": "274",
-     "sets": "4:3"
+     "sets": "5:6"
     },
     {
      "id": "martin-danis",
@@ -2008,6 +2008,14 @@
     {
      "a": "tomas-tacheci",
      "b": "libor-kubanek",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "tomas-tacheci",
+     "walkover": false
+    },
+    {
+     "a": "tomas-tacheci",
+     "b": "tomas-hulle",
      "sets_a": 3,
      "sets_b": 1,
      "winner": "tomas-tacheci",
@@ -2258,6 +2266,14 @@
      "sets_b": 1,
      "winner": "jan-machovec-t",
      "walkover": false
+    },
+    {
+     "a": "jan-machovec-t",
+     "b": "karel-hacker",
+     "sets_a": 3,
+     "sets_b": 0,
+     "winner": "jan-machovec-t",
+     "walkover": false
     }
    ]
   },
@@ -2399,10 +2415,10 @@
      "id": "17764",
      "name": "P*** N****",
      "place": 2,
-     "points_matches": "4",
+     "points_matches": "6",
      "points_place": "25",
-     "points_total": "269",
-     "sets": "7:6"
+     "points_total": "271",
+     "sets": "10:6"
     },
     {
      "id": "michal-necas",
@@ -2420,7 +2436,7 @@
      "points_matches": "4",
      "points_place": "4",
      "points_total": "248",
-     "sets": "8:6"
+     "sets": "8:9"
     },
     {
      "id": "27091",
@@ -2472,6 +2488,14 @@
      "sets_b": 2,
      "winner": "17764",
      "walkover": false
+    },
+    {
+     "a": "17764",
+     "b": "filip-jodas",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "17764",
+     "walkover": true
     },
     {
      "a": "17764",
@@ -4413,10 +4437,10 @@
      "id": "petra-grusserova",
      "name": "Petra Grüsserová",
      "place": 2,
-     "points_matches": "4",
+     "points_matches": "6",
      "points_place": "25",
-     "points_total": "149",
-     "sets": "7:4"
+     "points_total": "151",
+     "sets": "10:5"
     },
     {
      "id": "62379",
@@ -4425,7 +4449,7 @@
      "points_matches": "4",
      "points_place": "12",
      "points_total": "136",
-     "sets": "6:4"
+     "sets": "7:7"
     },
     {
      "id": "tereza-mach-hraskova",
@@ -4478,6 +4502,14 @@
      "sets_b": null,
      "winner": "ondrej-ungr",
      "walkover": true
+    },
+    {
+     "a": "petra-grusserova",
+     "b": "62379",
+     "sets_a": 3,
+     "sets_b": 1,
+     "winner": "petra-grusserova",
+     "walkover": false
     },
     {
      "a": "petra-grusserova",
@@ -4681,31 +4713,31 @@
      "sets": "11:3"
     },
     {
-     "id": "volodymyr-lugovyy",
-     "name": "Volodymyr Lugovyy",
+     "id": "miroslav-osmancik",
+     "name": "Miroslav Osmančík",
      "place": 3,
      "points_matches": "2",
      "points_place": "12",
      "points_total": "114",
-     "sets": "5:9"
+     "sets": "3:6"
     },
     {
-     "id": "miroslav-osmancik",
-     "name": "Miroslav Osmančík",
+     "id": "volodymyr-lugovyy",
+     "name": "Volodymyr Lugovyy",
      "place": 4,
      "points_matches": "2",
      "points_place": "4",
      "points_total": "106",
-     "sets": "3:6"
+     "sets": "5:9"
     },
     {
      "id": "milan-peterka",
      "name": "Milan Peterka",
      "place": 5,
-     "points_matches": "0",
+     "points_matches": "2",
      "points_place": "0",
-     "points_total": "100",
-     "sets": "0:12"
+     "points_total": "102",
+     "sets": "3:9"
     }
    ],
    "matches": [
@@ -4727,6 +4759,14 @@
     },
     {
      "a": "jan-pivonka",
+     "b": "miroslav-osmancik",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "jan-pivonka",
+     "walkover": true
+    },
+    {
+     "a": "jan-pivonka",
      "b": "volodymyr-lugovyy",
      "sets_a": 3,
      "sets_b": 0,
@@ -4734,20 +4774,20 @@
      "walkover": false
     },
     {
-     "a": "jan-pivonka",
-     "b": "miroslav-osmancik",
-     "sets_a": null,
-     "sets_b": null,
-     "winner": "jan-pivonka",
-     "walkover": true
-    },
-    {
-     "a": "volodymyr-lugovyy",
-     "b": "miroslav-osmancik",
+     "a": "miroslav-osmancik",
+     "b": "volodymyr-lugovyy",
      "sets_a": null,
      "sets_b": null,
      "winner": "volodymyr-lugovyy",
      "walkover": true
+    },
+    {
+     "a": "volodymyr-lugovyy",
+     "b": "milan-peterka",
+     "sets_a": 0,
+     "sets_b": 3,
+     "winner": "milan-peterka",
+     "walkover": false
     }
    ]
   },
