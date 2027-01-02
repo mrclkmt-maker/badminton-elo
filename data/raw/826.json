@@ -6,7 +6,7 @@
   "month": 12,
   "order": 198
  },
- "scraped": "2027-01-01",
+ "scraped": "2027-01-02",
  "groups": [
   {
    "result_id": 0,
@@ -1941,10 +1941,10 @@
      "id": "martin-drbohlav-v",
      "name": "Martin Drbohlav",
      "place": 3,
-     "points_matches": "2",
+     "points_matches": "4",
      "points_place": "12",
-     "points_total": "274",
-     "sets": "3:3"
+     "points_total": "276",
+     "sets": "6:3"
     },
     {
      "id": "iva-hackl",
@@ -1953,7 +1953,7 @@
      "points_matches": "0",
      "points_place": "4",
      "points_total": "264",
-     "sets": "0:6"
+     "sets": "0:9"
     },
     {
      "id": "petr-slaich",
@@ -1997,6 +1997,14 @@
      "sets_b": 0,
      "winner": "ondrej-pohan",
      "walkover": false
+    },
+    {
+     "a": "martin-drbohlav-v",
+     "b": "iva-hackl",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "martin-drbohlav-v",
+     "walkover": true
     }
    ]
   },
@@ -3232,10 +3240,10 @@
      "id": "55524",
      "name": "M***** H*******",
      "place": 1,
-     "points_matches": "6",
+     "points_matches": "8",
      "points_place": "30",
-     "points_total": "236",
-     "sets": "9:2"
+     "points_total": "238",
+     "sets": "12:2"
     },
     {
      "id": "roman-fojtik",
@@ -3262,7 +3270,7 @@
      "points_matches": "0",
      "points_place": "4",
      "points_total": "204",
-     "sets": "0:3"
+     "sets": "0:6"
     },
     {
      "id": "ondrej-kolda",
@@ -3290,6 +3298,14 @@
      "sets_b": 1,
      "winner": "55524",
      "walkover": false
+    },
+    {
+     "a": "55524",
+     "b": "jan-motejzik",
+     "sets_a": null,
+     "sets_b": null,
+     "winner": "55524",
+     "walkover": true
     },
     {
      "a": "55524",
